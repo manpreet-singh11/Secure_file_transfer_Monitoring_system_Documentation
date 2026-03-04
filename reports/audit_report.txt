@@ -1,0 +1,74 @@
+=== SECURE FILE TRANSFER MONITORING REPORT ===
+Report Generated: 2026-03-03 07:04:26
+---------------------------------------------
+Total Normal Events: 37
+Total Suspicious Events: 23
+Integrity Violations: 0
+Sensitive File Accesses: 4
+Deleted Files: 8
+---------------------------------------------
+
+DETAILED SUSPICIOUS EVENTS:
+[2026-03-03 06:57:03] [WARNING] CREATED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (6).txt | Reasons: Mass created activity detected
+[2026-03-03 06:57:04] [WARNING] CREATED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (7).txt | Reasons: Mass created activity detected
+[2026-03-03 06:57:04] [WARNING] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (7).txt | Reasons: Mass modified activity detected
+[2026-03-03 06:57:05] [WARNING] CREATED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (8).txt | Reasons: Mass created activity detected
+[2026-03-03 06:57:05] [WARNING] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (8).txt | Reasons: Mass modified activity detected
+[2026-03-03 06:57:07] [WARNING] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (5).txt | Reasons: Mass modified activity detected
+[2026-03-03 06:57:07] [WARNING] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (4).txt | Reasons: Mass modified activity detected
+[2026-03-03 06:57:07] [WARNING] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (7).txt | Reasons: Mass modified activity detected
+[2026-03-03 06:57:07] [WARNING] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (8).txt | Reasons: Mass modified activity detected
+[2026-03-03 06:57:07] [WARNING] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (6).txt | Reasons: Mass modified activity detected
+[2026-03-03 06:57:07] [WARNING] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (4).txt | Reasons: Mass modified activity detected
+[2026-03-03 06:57:07] [WARNING] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (5).txt | Reasons: Mass modified activity detected
+[2026-03-03 06:57:07] [WARNING] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (6).txt | Reasons: Mass modified activity detected
+[2026-03-03 06:57:32] [WARNING] DELETED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (4).txt | Reasons: Mass deleted activity detected
+[2026-03-03 06:57:32] [WARNING] DELETED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (5).txt | Reasons: Mass deleted activity detected
+[2026-03-03 06:57:32] [WARNING] DELETED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (6).txt | Reasons: Mass deleted activity detected
+[2026-03-03 06:57:32] [WARNING] DELETED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (7).txt | Reasons: Mass deleted activity detected
+[2026-03-03 06:57:32] [WARNING] DELETED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (8).txt | Reasons: Mass deleted activity detected
+[2026-03-03 06:57:32] [WARNING] DELETED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy.txt | Reasons: Mass deleted activity detected
+[2026-03-03 06:58:28] [WARNING] CREATED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\confidential\mak1.txt | Reasons: Sensitive file created
+[2026-03-03 06:58:39] [WARNING] DELETED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\confidential\mak1.txt | Reasons: Sensitive file deleted
+[2026-03-03 06:58:54] [WARNING] DELETED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\sensitive\file_sens1.txt.txt | Reasons: Sensitive file deleted
+[2026-03-03 06:59:07] [WARNING] CREATED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\sensitive\mak1.txt | Reasons: Sensitive file created
+
+DETAILED NORMAL EVENTS:
+[2026-03-03 06:54:40] DELETED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\file2.txt
+[2026-03-03 06:54:59] CREATED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy.txt
+[2026-03-03 06:54:59] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy.txt
+[2026-03-03 06:54:59] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1.txt
+[2026-03-03 06:54:59] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy.txt
+[2026-03-03 06:55:01] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy.txt
+[2026-03-03 06:55:26] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\monitorfile.txt
+[2026-03-03 06:55:33] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\monitorfile.txt
+[2026-03-03 06:55:34] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\monitorfile.txt
+[2026-03-03 06:55:34] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\monitorfile.txt
+[2026-03-03 06:56:13] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\monitorfile.txt
+[2026-03-03 06:56:15] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\monitorfile.txt
+[2026-03-03 06:56:15] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\monitorfile.txt
+[2026-03-03 06:56:45] DELETED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\monitorfile.txt
+[2026-03-03 06:57:00] CREATED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (2).txt
+[2026-03-03 06:57:00] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (2).txt
+[2026-03-03 06:57:01] CREATED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (3).txt
+[2026-03-03 06:57:01] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (3).txt
+[2026-03-03 06:57:02] CREATED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (4).txt
+[2026-03-03 06:57:02] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (4).txt
+[2026-03-03 06:57:02] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (2).txt
+[2026-03-03 06:57:03] CREATED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (5).txt
+[2026-03-03 06:57:03] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (5).txt
+[2026-03-03 06:57:03] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (6).txt
+[2026-03-03 06:57:04] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (3).txt
+[2026-03-03 06:57:32] DELETED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (2).txt
+[2026-03-03 06:57:32] DELETED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\mak1 - Copy (3).txt
+[2026-03-03 06:58:28] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\confidential\mak1.txt
+[2026-03-03 06:58:28] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\confidential
+[2026-03-03 06:58:31] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\confidential\mak1.txt
+[2026-03-03 06:58:39] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\confidential
+[2026-03-03 06:58:54] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\sensitive
+[2026-03-03 06:59:07] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\sensitive\mak1.txt
+[2026-03-03 06:59:07] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\sensitive
+[2026-03-03 06:59:09] MODIFIED -> C:\Users\manpr\OneDrive\Desktop\file_analyse_sys\monitored_data\sensitive\mak1.txt
+[2026-03-03 06:59:31] DELETED -> F:\\mak1.txt
+[2026-03-03 06:59:38] DELETED -> F:\\file1.txt
+=============================================
